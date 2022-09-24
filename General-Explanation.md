@@ -31,4 +31,4 @@ The program provides 3 basic interfaces:
 6. when you are ready select ```SAVE```, choose the name of the flow and the newly created flow is now loaded to the system and ready for execution.
 
 ## Create a new plugin
-Please refer to this [doc](https://github.com/HakoStan/BlizShield/blob/main/Docs/NewPlugin/README.md)
+Please refer to this [doc](https://github.com/HakoStan/BlizShield/wiki/New-Plugin)
